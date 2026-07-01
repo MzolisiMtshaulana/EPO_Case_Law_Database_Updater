@@ -1,0 +1,15 @@
+Upload the CONTENTS of this folder to your GitHub repository, not this folder itself.
+
+Your repository root must show these items directly:
+
+.github/
+src/
+requirements.txt
+README.md
+build_windows_exe.bat
+run_from_source.bat
+
+Most important:
+.github/workflows/build-windows-exe.yml
+
+After committing those files, open the Actions tab. You should see "Build Windows EXE" on the left.
